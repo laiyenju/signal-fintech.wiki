@@ -392,6 +392,252 @@
           "ineligible": 30
         }
       }
+    },
+    {
+      "runAt": "2026-07-24T21:49:28Z",
+      "outcome": "no_change",
+      "notes": "本輪距上一輪僅約 5.5 小時，兩 scope 的 cover 皆已於今日（台北 7/25）鎖定為「本日觀察」，不得替換。RSS 與 Readwise 候選中，台灣端全為股市、半導體、油價、詐騙、亞資中心政策等 C 類；全球端 TLDR Fintech 07-23 期新聞已於前輪全數收錄，本輪無尚未收錄且可追溯的全新 A 類金融科技事件，既有 others 亦無同事件實質後續。依寧缺勿濫與不得虛構原則，本輪維持不變（no_change）。",
+      "sources": [
+        {
+          "name": "Banking Dive",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "Bankless",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "CoinDesk",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "Finextra",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "Hacker News",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "NYT Dealbook",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "NYT Economy",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "NYT Technology",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "PYMNTS",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "TLDR AI",
+          "scope": "global",
+          "windowItems": 34,
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Dev",
+          "scope": "global",
+          "windowItems": 27,
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Fintech",
+          "scope": "global",
+          "windowItems": 15,
+          "contributed": 0
+        },
+        {
+          "name": "TechCrunch Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "Techmeme",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "The Block",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "The Fintech Times",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "Yahoo 財經",
+          "scope": "tw",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（科技）",
+          "scope": "tw",
+          "windowItems": 7,
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（財經）",
+          "scope": "tw",
+          "windowItems": 20,
+          "contributed": 0
+        },
+        {
+          "name": "公視新聞",
+          "scope": "tw",
+          "windowItems": 25,
+          "contributed": 0
+        },
+        {
+          "name": "科技新報",
+          "scope": "tw",
+          "windowItems": 40,
+          "contributed": 0
+        },
+        {
+          "name": "經濟日報",
+          "scope": "tw",
+          "windowItems": 20,
+          "contributed": 0
+        }
+      ],
+      "tw": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：本輪台灣範疇未出現尚未收錄的全新金融科技重點新聞",
+          "eventKey": null
+        },
+        "scoredPool": [],
+        "rejectedSummary": {
+          "total": 21,
+          "eligible": 0,
+          "ineligible": 21
+        }
+      },
+      "global": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：本輪全球範疇未取得可追溯的全新金融科技重點事件",
+          "eventKey": null
+        },
+        "scoredPool": [
+          {
+            "eventKey": "alpaca-435m-brokerage-2026-07",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 3,
+            "volume": 1,
+            "score": 2.2,
+            "decision": "dropped",
+            "reason": "raw_items 內該則 link 指向不相關的 Bloomberg（Kimi K3）文章，無可追溯的公開原始連結；Readwise 亦無對應乾淨 primary-source，依只用真實公開來源與不得虛構原則不予收錄。"
+          },
+          {
+            "eventKey": "juspay-recurly-integration-2026-07",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 1,
+            "volume": 1,
+            "score": 1.0,
+            "decision": "dropped",
+            "reason": "單一新聞稿、影響力低、無監理或市場規模連鎖效應，綜合分數未達 others 2.5 門檻。"
+          },
+          {
+            "eventKey": "amazon-affirm-bnpl-b2b-2026-07-24",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 3,
+            "volume": 1,
+            "score": 2.2,
+            "decision": "dropped",
+            "reason": "同事件已於前輪收錄為 global others（07-24），本輪 TLDR 為同期重複報導、無實質新進展，依不重複發稿略過。"
+          },
+          {
+            "eventKey": "chime-in-app-investing-2026-07-23",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "同事件已於前輪收錄為 global others（07-23），本輪無新進展。"
+          },
+          {
+            "eventKey": "intuit-business-credit-card-2026-07-23",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "同事件已於前輪收錄為 global others（07-23），本輪無新進展。"
+          },
+          {
+            "eventKey": "ant-international-1.2b-2026-07-21",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 3,
+            "volume": 1,
+            "score": 2.2,
+            "decision": "dropped",
+            "reason": "同事件已於前輪收錄為 global others（07-21），本輪無新進展。"
+          },
+          {
+            "eventKey": "nubank-acquire-banco-porto-real-2026-07-23",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "同事件已於前輪收錄為 global others（07-23），本輪無新進展。"
+          },
+          {
+            "eventKey": "augustus-series-b-180m-2026-07-23",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "同事件已於前輪收錄為 global others（07-23），本輪無新進展。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 12,
+          "eligible": 8,
+          "ineligible": 4
+        }
+      }
     }
   ]
 }
