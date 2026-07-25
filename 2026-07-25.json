@@ -638,6 +638,192 @@
           "ineligible": 4
         }
       }
+    },
+    {
+      "runAt": "2026-07-25T00:45:47Z",
+      "outcome": "no_change",
+      "notes": "本輪台北時間7/25凌晨執行：兩範疇cover.date均為今日、已鎖定，僅能處理others與context。7天保留期內無過期項目、無同事件實質後續。TW候選全屬C類（台股重挫、301關稅、油價、半導體、聖石金業吸金、亞資中心境外基金鬆綁與亞資專法屬資產管理政策非金融科技核心）。全球金融科技RSS源（Finextra、CoinDesk、The Block、PYMNTS、Banking Dive）本輪遭proxy 403封鎖；Readwise內A類題材（Securitize上市募資、Tokenized談Ramp改採穩定幣）僅有播客/mp3/官網首頁或beehiiv追蹤連結，抽不出可追溯公開原始媒體URL，依規則7不予收錄。依寧缺勿濫，本輪無合格新進內容，data.json維持不變（no_change）。",
+      "sources": [
+        {
+          "name": "Banking Dive",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "Bankless",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "CoinDesk",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "Finextra",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "Hacker News",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "NYT Dealbook",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "NYT Economy",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "NYT Technology",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "PYMNTS",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "TLDR AI",
+          "scope": "global",
+          "windowItems": 19,
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Dev",
+          "scope": "global",
+          "windowItems": 13,
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "TechCrunch Fintech",
+          "scope": "global",
+          "windowItems": 1,
+          "contributed": 0
+        },
+        {
+          "name": "Techmeme",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "The Block",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "The Fintech Times",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "Yahoo 財經",
+          "scope": "tw",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（科技）",
+          "scope": "tw",
+          "windowItems": 6,
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（財經）",
+          "scope": "tw",
+          "windowItems": 20,
+          "contributed": 0
+        },
+        {
+          "name": "公視新聞",
+          "scope": "tw",
+          "windowItems": 25,
+          "contributed": 0
+        },
+        {
+          "name": "科技新報",
+          "scope": "tw",
+          "windowItems": 40,
+          "contributed": 0
+        },
+        {
+          "name": "經濟日報",
+          "scope": "tw",
+          "windowItems": 20,
+          "contributed": 0
+        }
+      ],
+      "tw": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：本輪台灣範疇未出現尚未收錄的全新金融科技重點新聞",
+          "eventKey": null
+        },
+        "scoredPool": [],
+        "rejectedSummary": {
+          "total": 8,
+          "eligible": 0,
+          "ineligible": 8
+        }
+      },
+      "global": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：本輪全球範疇未取得可追溯的全新金融科技重點事件",
+          "eventKey": null
+        },
+        "scoredPool": [
+          {
+            "eventKey": "securitize-public-tokenized-equity",
+            "source": "Readwise/Bankless(podcast)",
+            "class": "A",
+            "impact": 4,
+            "volume": 1,
+            "score": 2.8,
+            "decision": "dropped",
+            "reason": "Securitize上市、募資4億美元並代幣化自身股權屬A類代幣化基礎設施重點，但本輪僅見Bankless播客(mp3)與securitize.io首頁，無可追溯的公開原始媒體文章連結，依規則7不予收錄。"
+          },
+          {
+            "eventKey": "ramp-stablecoin-crossborder",
+            "source": "Readwise/Tokenized(beehiiv)",
+            "class": "A",
+            "impact": 3,
+            "volume": 1,
+            "score": 2.2,
+            "decision": "dropped",
+            "reason": "Tokenized電子報評論Ramp改採穩定幣與Stripe跨境策略，屬A類題材，但內文全為beehiiv追蹤連結，抽不出公開原始媒體URL，依規則7不予收錄。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 6,
+          "eligible": 2,
+          "ineligible": 4
+        }
+      }
     }
   ]
 }
