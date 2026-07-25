@@ -1776,6 +1776,308 @@
           "ineligible": 3
         }
       }
+    },
+    {
+      "runAt": "2026-07-25T15:52:19Z",
+      "outcome": "published",
+      "notes": "全球主流金融科技 RSS（Finextra、CoinDesk 直連、PaymentsDive 等）本輪遭 egress 政策 403 阻擋，改以 Readwise Reader 的 CoinDesk 原文為主力來源；兩地 cover 今日已鎖定，僅新增 global 兩則代幣化 RWA 要聞。台灣候選全為股市行情與總經新聞，無合格金融科技題材。",
+      "sources": [
+        {
+          "name": "Banking Dive",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Bankless",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "CoinDesk",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Finextra",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Hacker News",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Dealbook",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Economy",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Technology",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "PYMNTS",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR AI",
+          "scope": "global",
+          "windowItems": 19,
+          "viaRss": 19,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Dev",
+          "scope": "global",
+          "windowItems": 13,
+          "viaRss": 13,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TechCrunch Fintech",
+          "scope": "global",
+          "windowItems": 1,
+          "viaRss": 1,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "Techmeme",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Block",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Fintech Times",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Yahoo 財經",
+          "scope": "tw",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（科技）",
+          "scope": "tw",
+          "windowItems": 8,
+          "viaRss": 8,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（財經）",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "公視新聞",
+          "scope": "tw",
+          "windowItems": 25,
+          "viaRss": 25,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "科技新報",
+          "scope": "tw",
+          "windowItems": 40,
+          "viaRss": 40,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "經濟日報",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        }
+      ],
+      "tw": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：過去 24 小時台灣沒有新的金融科技重點事件",
+          "eventKey": null
+        },
+        "scoredPool": [],
+        "rejectedSummary": {
+          "total": 0,
+          "eligible": 0,
+          "ineligible": 0
+        }
+      },
+      "global": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：過去 24 小時全球沒有新的金融科技重點事件",
+          "eventKey": null
+        },
+        "scoredPool": [
+          {
+            "eventKey": "robinhood-chain-rwa",
+            "source": "Readwise Reader (CoinDesk)",
+            "class": "A",
+            "impact": 3,
+            "volume": 2,
+            "score": 2.6,
+            "decision": "others",
+            "reason": "Robinhood 自建鏈代幣化股票開始上量交易，屬代幣化證券基礎設施實質進展，數位資產頂層 A 類。"
+          },
+          {
+            "eventKey": "brazil-cow-tokenization",
+            "source": "Readwise Reader (CoinDesk)",
+            "class": "A",
+            "impact": 3,
+            "volume": 2,
+            "score": 2.6,
+            "decision": "others",
+            "reason": "全球首例牲畜代幣化上 B3 融資，以 RWA 代幣化解決農企信貸，屬具體部署的金融科技用例。"
+          },
+          {
+            "eventKey": "world-network-52m",
+            "source": "Readwise Reader (CoinDesk)",
+            "class": "A",
+            "impact": 3,
+            "volume": 2,
+            "score": 2.6,
+            "decision": "dropped",
+            "reason": "同一 5,250 萬美元募資事件昨日已收錄於 others，無實質新資訊，去重略過。"
+          },
+          {
+            "eventKey": "clarity-act-ethics",
+            "source": "Readwise Reader (CoinDesk)",
+            "class": "B",
+            "impact": 2,
+            "volume": 2,
+            "score": 2.0,
+            "decision": "dropped",
+            "reason": "CLARITY Act 尚未通過、聚焦倫理條款政治攻防，缺乏已改變基礎設施的具體證據，未達 B 類門檻。"
+          },
+          {
+            "eventKey": "weather-derivatives-tokenization",
+            "source": "Readwise Reader (CoinDesk)",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "CoinDesk 觀點評論而非具體新聞事件，且分數未達 2.5。"
+          },
+          {
+            "eventKey": "lmax-sale-ipo",
+            "source": "Readwise Reader (CoinDesk)",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "原文網址日期為 2026-05-22 的舊稿於 feed 重新出現，非本次窗口新事件，可追溯性不足。"
+          },
+          {
+            "eventKey": "strategy-btc-metrics",
+            "source": "Readwise Reader (CoinDesk)",
+            "class": "C",
+            "impact": 1,
+            "volume": 1,
+            "score": 1.0,
+            "decision": "dropped",
+            "reason": "比特幣財庫公司調整揭露指標，屬純幣價與會計揭露，C 類淘汰。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 7,
+          "eligible": 6,
+          "ineligible": 1
+        }
+      }
     }
   ]
 }
