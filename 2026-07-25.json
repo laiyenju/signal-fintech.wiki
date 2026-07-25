@@ -824,6 +824,202 @@
           "ineligible": 4
         }
       }
+    },
+    {
+      "runAt": "2026-07-25T03:53:20Z",
+      "outcome": "published",
+      "notes": "本輪覆蓋前一輪約3.5小時後執行，兩範疇cover於今日皆已鎖定為「本日觀察」。台灣範疇候選仍以地緣政治、半導體與傳統金融為主，無合格全新A類。全球範疇自CoinDesk（經Readwise）取得World Network完成5,250萬美元數位身分募資，屬A類且達門檻，新增為一則本週要聞；其餘策展電子報僅含追蹤連結、無可追溯原始來源，依規不收。",
+      "sources": [
+        {
+          "name": "Banking Dive",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "Bankless",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "CoinDesk",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 1
+        },
+        {
+          "name": "Finextra",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "Hacker News",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "NYT Dealbook",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "NYT Economy",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "NYT Technology",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "PYMNTS",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "TLDR AI",
+          "scope": "global",
+          "windowItems": 19,
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Dev",
+          "scope": "global",
+          "windowItems": 13,
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "TechCrunch Fintech",
+          "scope": "global",
+          "windowItems": 1,
+          "contributed": 0
+        },
+        {
+          "name": "Techmeme",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "The Block",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "The Fintech Times",
+          "scope": "global",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "Yahoo 財經",
+          "scope": "tw",
+          "windowItems": 0,
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（科技）",
+          "scope": "tw",
+          "windowItems": 6,
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（財經）",
+          "scope": "tw",
+          "windowItems": 20,
+          "contributed": 0
+        },
+        {
+          "name": "公視新聞",
+          "scope": "tw",
+          "windowItems": 25,
+          "contributed": 0
+        },
+        {
+          "name": "科技新報",
+          "scope": "tw",
+          "windowItems": 40,
+          "contributed": 0
+        },
+        {
+          "name": "經濟日報",
+          "scope": "tw",
+          "windowItems": 20,
+          "contributed": 0
+        }
+      ],
+      "tw": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：本輪台灣範疇未出現尚未收錄的全新金融科技重點新聞",
+          "eventKey": null
+        },
+        "scoredPool": [],
+        "rejectedSummary": {
+          "total": 5,
+          "eligible": 0,
+          "ineligible": 5
+        }
+      },
+      "global": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：本輪全球範疇未取得可追溯的全新金融科技重點事件",
+          "eventKey": null
+        },
+        "scoredPool": [
+          {
+            "eventKey": "global-world-network-52m-2026-07-24",
+            "source": "CoinDesk",
+            "class": "A",
+            "impact": 3,
+            "volume": 2,
+            "score": 2.6,
+            "decision": "others",
+            "reason": "World Foundation完成5,250萬美元數位身分募資，Proof of Human屬A類金融基礎設施，綜合分數達門檻，新增為本週要聞。"
+          },
+          {
+            "eventKey": "global-brazil-tokenized-cows-2026-07-24",
+            "source": "CoinDesk",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "巴西酪農把乳牛代幣化取得貸款雖屬A類代幣化題材，但屬10頭牛的小規模試點、單一來源、無連鎖效應，綜合分數1.6未達2.5門檻。"
+          },
+          {
+            "eventKey": "global-clarity-act-ethics-2026-07-24",
+            "source": "CoinDesk",
+            "class": "B",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "CLARITY Act倫理條款讓步屬政治攻防角度、非改變fintech產品或基礎設施的具體證據，綜合分數未達門檻且B類不列入本輪。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 5,
+          "eligible": 3,
+          "ineligible": 2
+        }
+      }
     }
   ]
 }
