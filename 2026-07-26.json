@@ -1754,6 +1754,298 @@
           "ineligible": 6
         }
       }
+    },
+    {
+      "runAt": "2026-07-26T15:54:34Z",
+      "outcome": "published",
+      "notes": "tw、global 的 cover 皆已於今日（台北）鎖定，本輪僅新增內容。全球端加入 Stripe 洽購 OpenRouter（約 100 億美元）與 Revolut 估值衝上 1,150 億美元兩則重量級金融科技新聞為本週要聞。主要外媒 RSS 遭網路政策阻擋 403，改以 Readwise Reader 之 CoinDesk／策展電子報候選與網路搜尋交叉佐證來源與數字。台灣端無合格金融科技新事件，維持原狀。",
+      "sources": [
+        {
+          "name": "Banking Dive",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Bankless",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "CoinDesk",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Finextra",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Hacker News",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Dealbook",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Economy",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Technology",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "PYMNTS",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR AI",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Dev",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TechCrunch Fintech",
+          "scope": "global",
+          "windowItems": 1,
+          "viaRss": 1,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "Techmeme",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Block",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Fintech Times",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Yahoo 財經",
+          "scope": "tw",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（科技）",
+          "scope": "tw",
+          "windowItems": 5,
+          "viaRss": 5,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（財經）",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "公視新聞",
+          "scope": "tw",
+          "windowItems": 25,
+          "viaRss": 25,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "科技新報",
+          "scope": "tw",
+          "windowItems": 40,
+          "viaRss": 40,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "經濟日報",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        }
+      ],
+      "tw": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：過去 24 小時台灣沒有新的金融科技重點事件",
+          "eventKey": null
+        },
+        "scoredPool": [],
+        "rejectedSummary": {
+          "total": 6,
+          "eligible": 0,
+          "ineligible": 6
+        }
+      },
+      "global": {
+        "cover": {
+          "tier": "top",
+          "headline": "俄羅斯最大銀行 Sberbank 將於年底前建置加密交易與託管基礎設施，把加密資產納入受監理金融體系",
+          "eventKey": null
+        },
+        "scoredPool": [
+          {
+            "eventKey": "stripe-openrouter-acquisition",
+            "source": "Fintech Brainfood",
+            "class": "A",
+            "impact": 4,
+            "volume": 5,
+            "score": 4.4,
+            "decision": "others",
+            "reason": "Stripe 洽購 OpenRouter 約 100 億美元，WSJ 首發並多家跟進，A 類高分；cover 已鎖定故入本週要聞。"
+          },
+          {
+            "eventKey": "revolut-115bn-valuation",
+            "source": "Fintech Brainfood",
+            "class": "A",
+            "impact": 4,
+            "volume": 4,
+            "score": 4.0,
+            "decision": "others",
+            "reason": "Revolut 二級股權估值 1,150 億美元，彭博確認，全球最有價值私人金融科技公司，A 類高分入本週要聞。"
+          },
+          {
+            "eventKey": "bitmart-shutdown",
+            "source": "CoinDesk",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "單一中型交易所停業、未說明原因，影響力與報導量偏低，未達 2.5 門檻。"
+          },
+          {
+            "eventKey": "cftc-prediction-markets-advisory",
+            "source": "CoinDesk",
+            "class": "B",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "CFTC 重申性勸誡而非新法規，影響力有限、單一來源，未達門檻。"
+          },
+          {
+            "eventKey": "digital-asset-market-clarity-act",
+            "source": "CoinDesk",
+            "class": "B",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "立法仍在辯論、通過與否未定，缺乏改變產品的具體證據，且屬邊界議題，未達門檻。"
+          },
+          {
+            "eventKey": "lmax-sale-ipo",
+            "source": "CoinDesk",
+            "class": "A",
+            "impact": 3,
+            "volume": 1,
+            "score": 2.2,
+            "decision": "dropped",
+            "reason": "來源 URL 為 5 月舊文重刊，非本輪新事件，予以排除。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 11,
+          "eligible": 6,
+          "ineligible": 5
+        }
+      }
     }
   ]
 }
