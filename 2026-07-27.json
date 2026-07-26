@@ -1,0 +1,348 @@
+{
+  "date": "2026-07-27",
+  "runs": [
+    {
+      "runAt": "2026-07-26T18:55:54Z",
+      "outcome": "published",
+      "notes": "全球 fintech RSS（CoinDesk/Finextra/PYMNTS/The Block 等）與 HN 皆被 egress 政策 403 封鎖，全球候選改由 Readwise Reader 的 CoinDesk feed 供應；台灣今日無金融科技核心事件，故台灣維持本日觀察。全球換日：Sberbank 前 cover 轉存 others，新 cover 取本日最具體的 A 類事件 BitMart 交易所結束營運（影響力 2，watch）。",
+      "sources": [
+        {
+          "name": "Banking Dive",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Bankless",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "CoinDesk",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Finextra",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Hacker News",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Dealbook",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Economy",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Technology",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "PYMNTS",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR AI",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Dev",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TechCrunch Fintech",
+          "scope": "global",
+          "windowItems": 1,
+          "viaRss": 1,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "Techmeme",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Block",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Fintech Times",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Yahoo 財經",
+          "scope": "tw",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（科技）",
+          "scope": "tw",
+          "windowItems": 5,
+          "viaRss": 5,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（財經）",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "公視新聞",
+          "scope": "tw",
+          "windowItems": 25,
+          "viaRss": 25,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "科技新報",
+          "scope": "tw",
+          "windowItems": 40,
+          "viaRss": 40,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "經濟日報",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        }
+      ],
+      "tw": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：過去 24 小時台灣沒有新的金融科技重點事件",
+          "eventKey": null
+        },
+        "scoredPool": [
+          {
+            "eventKey": "fsc-four-loans-credit-data",
+            "source": "經濟日報",
+            "class": "C",
+            "impact": 1,
+            "volume": 1,
+            "score": 1.0,
+            "decision": "dropped",
+            "reason": "金管會防堵「四貸同堂」授信資訊落差屬消費信貸風險監理，數據/科技非核心，判為 C 類。"
+          },
+          {
+            "eventKey": "fsc-bank-credit-risk-comment",
+            "source": "中央社 CNA（財經）",
+            "class": "C",
+            "impact": 1,
+            "volume": 1,
+            "score": 1.0,
+            "decision": "dropped",
+            "reason": "金管會例行評論銀行授信風險與房貸信貸成長，屬一般監理談話，C 類。"
+          },
+          {
+            "eventKey": "national-banks-realestate-lending",
+            "source": "中央社 CNA（財經）",
+            "class": "C",
+            "impact": 1,
+            "volume": 2,
+            "score": 1.4,
+            "decision": "dropped",
+            "reason": "國銀不動產放款比率與房貸單月增額屬傳統銀行統計，C 類。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 3,
+          "eligible": 0,
+          "ineligible": 3
+        }
+      },
+      "global": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：加密貨幣交易所 BitMart 宣布結束營運，平台代幣 BMX 單日崩跌 58%",
+          "eventKey": "bitmart-shutdown"
+        },
+        "scoredPool": [
+          {
+            "eventKey": "bitmart-shutdown",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "cover",
+            "reason": "九年老牌加密交易所結束營運屬數位資產交易基礎設施事件（A 類）；影響力不足 3、單一來源，設為 watch cover，也是本日全球最具體的新 A 類事件。"
+          },
+          {
+            "eventKey": "cftc-prediction-markets-advisory",
+            "source": "Readwise/CoinDesk",
+            "class": "B",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "CFTC 對預測市場自我認證發警示屬監理邊界（B），僅為警示非決議，分數未達 2.5，淘汰。"
+          },
+          {
+            "eventKey": "clarity-act-status",
+            "source": "Readwise/CoinDesk",
+            "class": "B",
+            "impact": 3,
+            "volume": 1,
+            "score": 2.2,
+            "decision": "dropped",
+            "reason": "CLARITY 加密市場結構法案進度屬重大立法（B），但為狀態分析非決定性事件、且 B 不得任 cover，分數 2.2 未達 others 門檻。"
+          },
+          {
+            "eventKey": "europe-crypto-mna-wave",
+            "source": "Readwise/CoinDesk",
+            "class": "B",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "MiCA/英國框架可能催化加密業併購屬推測性分析（可能而非已有證據），B 類且分數不足，淘汰。"
+          },
+          {
+            "eventKey": "nk-crypto-laundering-arrests",
+            "source": "Readwise/CoinDesk",
+            "class": "C",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "北韓逮捕洗錢駭客，抽掉加密後仍為完整犯罪/地緣新聞，未過 A 類測試，判 C 淘汰。"
+          },
+          {
+            "eventKey": "shiba-inu-surge",
+            "source": "Readwise/CoinDesk",
+            "class": "C",
+            "impact": 1,
+            "volume": 1,
+            "score": 1.0,
+            "decision": "dropped",
+            "reason": "純幣價異動，C 類。"
+          },
+          {
+            "eventKey": "strategy-btc-metrics",
+            "source": "Readwise/CoinDesk",
+            "class": "C",
+            "impact": 1,
+            "volume": 1,
+            "score": 1.0,
+            "decision": "dropped",
+            "reason": "Strategy 調整比特幣指標揭露屬公司財務揭露/幣價脈絡，C 類。"
+          },
+          {
+            "eventKey": "weather-derivatives-tokenization",
+            "source": "Readwise/CoinDesk",
+            "class": "C",
+            "impact": 1,
+            "volume": 1,
+            "score": 1.0,
+            "decision": "dropped",
+            "reason": "代幣化天氣衍生品為觀點評論，非新聞事件，C 類。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 8,
+          "eligible": 4,
+          "ineligible": 4
+        }
+      }
+    }
+  ]
+}
