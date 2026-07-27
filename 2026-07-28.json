@@ -1,0 +1,327 @@
+{
+  "date": "2026-07-28",
+  "runs": [
+    {
+      "runAt": "2026-07-27T18:57:23Z",
+      "outcome": "published",
+      "notes": "台北換日、兩個 scope 的 cover 皆未鎖定。全球主要來源（CoinDesk、Finextra、Bloomberg 等）遭網路政策封鎖，僅 Readwise feed 的 CoinDesk 摘要與台媒 RSS 可用；社群 API（HN）亦封鎖，故社群欄位全為空。台灣今日無以金融科技為核心的重點事件，維持本日觀察；全球以 Securitize 取得 SEC 投顧牌照為本日最重點，並收錄永續合約叩關華爾街，前一則 BitMart 收攤 cover 依規轉存為要聞。",
+      "sources": [
+        {
+          "name": "Banking Dive",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Bankless",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "CoinDesk",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Finextra",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Hacker News",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Dealbook",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Economy",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Technology",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "PYMNTS",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR AI",
+          "scope": "global",
+          "windowItems": 15,
+          "viaRss": 15,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Dev",
+          "scope": "global",
+          "windowItems": 14,
+          "viaRss": 14,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Fintech",
+          "scope": "global",
+          "windowItems": 10,
+          "viaRss": 10,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TechCrunch Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Techmeme",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Block",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Fintech Times",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Yahoo 財經",
+          "scope": "tw",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（科技）",
+          "scope": "tw",
+          "windowItems": 7,
+          "viaRss": 7,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（財經）",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "公視新聞",
+          "scope": "tw",
+          "windowItems": 25,
+          "viaRss": 25,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "科技新報",
+          "scope": "tw",
+          "windowItems": 40,
+          "viaRss": 40,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "經濟日報",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        }
+      ],
+      "tw": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：過去 24 小時台灣沒有以金融科技為核心的重點事件",
+          "eventKey": null
+        },
+        "scoredPool": [],
+        "rejectedSummary": {
+          "total": 28,
+          "eligible": 0,
+          "ineligible": 28
+        }
+      },
+      "global": {
+        "cover": {
+          "tier": "top",
+          "headline": "代幣化平台 Securitize 取得美國 SEC 投資顧問牌照，強化華爾街與鏈上投資布局",
+          "eventKey": "securitize-sec-adviser-license"
+        },
+        "scoredPool": [
+          {
+            "eventKey": "securitize-sec-adviser-license",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 3,
+            "volume": 2,
+            "score": 2.6,
+            "decision": "cover",
+            "reason": "24 小時窗口內最強 A 類：代幣化基礎設施＋貝萊德夥伴＋SEC 投顧牌照里程碑，設為本日最重點。"
+          },
+          {
+            "eventKey": "perps-to-wall-street",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 3,
+            "volume": 2,
+            "score": 2.6,
+            "decision": "others",
+            "reason": "受監理永續合約進入華爾街屬結構性市場事件，列為要聞，並用掉本輪第 2 則加密頂層額度。"
+          },
+          {
+            "eventKey": "thailand-sec-bitkub-hack",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 3,
+            "volume": 2,
+            "score": 2.6,
+            "decision": "dropped",
+            "reason": "加密頂層新增已達 2 則上限，且屬 2021 年舊駭客案的監理回溯，割捨。"
+          },
+          {
+            "eventKey": "storj-chapter11",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 2,
+            "volume": 2,
+            "score": 2.0,
+            "decision": "dropped",
+            "reason": "綜合分數未達 2.5 門檻，且加密額度已滿。"
+          },
+          {
+            "eventKey": "lido-validator-consolidation",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 2,
+            "volume": 2,
+            "score": 2.0,
+            "decision": "dropped",
+            "reason": "偏技術性、影響面窄，未達門檻且加密額度已滿。"
+          },
+          {
+            "eventKey": "cantor-amina-listing",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "僅在探索上市、尚無決定，分數過低。"
+          },
+          {
+            "eventKey": "cftc-prediction-markets-advisory",
+            "source": "Readwise/CoinDesk",
+            "class": "B",
+            "impact": 3,
+            "volume": 2,
+            "score": 2.6,
+            "decision": "dropped",
+            "reason": "N<5 使 B 類上限為 0；且屬監理提醒非具體決議，割捨。"
+          },
+          {
+            "eventKey": "wise-us-charter-rejected",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 3,
+            "volume": 2,
+            "score": 2.6,
+            "decision": "dropped",
+            "reason": "來源為 Bloomberg 且遭代理封鎖、僅有標題無可查證內文，寧缺勿濫割捨。"
+          },
+          {
+            "eventKey": "revolut-australia-license",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 2,
+            "volume": 2,
+            "score": 2.0,
+            "decision": "dropped",
+            "reason": "Bloomberg 來源封鎖、僅標題無內文，無法撰寫，割捨。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 24,
+          "eligible": 9,
+          "ineligible": 15
+        }
+      }
+    }
+  ]
+}
