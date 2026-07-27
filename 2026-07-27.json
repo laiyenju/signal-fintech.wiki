@@ -1876,6 +1876,328 @@
           "ineligible": 9
         }
       }
+    },
+    {
+      "runAt": "2026-07-27T15:58:00Z",
+      "outcome": "published",
+      "notes": "本輪台北時間 7/27 深夜執行，tw 與 global 的 cover 皆於今日稍早鎖定，故僅處理 others 與 context。全球外媒 RSS 與 Hacker News API 本輪遭 egress 政策封鎖，改以 Readwise Reader 的 CoinDesk 來源補足；新增 Circle 收購 IBM 區塊鏈專利、Fanatics 收購交易所切入預測市場兩則 A 類 others，社群欄位因無法查證一律留空。",
+      "sources": [
+        {
+          "name": "Banking Dive",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Bankless",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "CoinDesk",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Finextra",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Hacker News",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Dealbook",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Economy",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Technology",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "PYMNTS",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR AI",
+          "scope": "global",
+          "windowItems": 15,
+          "viaRss": 15,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Dev",
+          "scope": "global",
+          "windowItems": 14,
+          "viaRss": 14,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Fintech",
+          "scope": "global",
+          "windowItems": 10,
+          "viaRss": 10,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TechCrunch Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Techmeme",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Block",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Fintech Times",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Yahoo 財經",
+          "scope": "tw",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（科技）",
+          "scope": "tw",
+          "windowItems": 7,
+          "viaRss": 7,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（財經）",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "公視新聞",
+          "scope": "tw",
+          "windowItems": 25,
+          "viaRss": 25,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "科技新報",
+          "scope": "tw",
+          "windowItems": 40,
+          "viaRss": 40,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "經濟日報",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        }
+      ],
+      "tw": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：過去 24 小時台灣沒有新的金融科技重點事件",
+          "eventKey": null
+        },
+        "scoredPool": [],
+        "rejectedSummary": {
+          "total": 6,
+          "eligible": 0,
+          "ineligible": 6
+        }
+      },
+      "global": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：加密貨幣交易所 BitMart 宣布結束營運，平台代幣 BMX 單日崩跌 58%",
+          "eventKey": null
+        },
+        "scoredPool": [
+          {
+            "eventKey": "circle-ibm-blockchain-patents",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 4,
+            "volume": 2,
+            "score": 3.2,
+            "decision": "others",
+            "reason": "穩定幣龍頭 Circle 成美國最大區塊鏈專利持有者，具規模與基礎設施競爭意涵，CoinDesk 加官方新聞稿雙來源，分數最高。"
+          },
+          {
+            "eventKey": "fanatics-prediction-markets-exchange",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 3,
+            "volume": 2,
+            "score": 2.6,
+            "decision": "others",
+            "reason": "Fanatics 併購受監理交易所與清算所自建預測市場基礎設施，屬金融市場基礎設施 A 類，雙來源達門檻。"
+          },
+          {
+            "eventKey": "securitize-sec-adviser-license",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 3,
+            "volume": 1,
+            "score": 2.2,
+            "decision": "dropped",
+            "reason": "代幣化龍頭取得 SEC 投顧登記雖具意義，但僅 CoinDesk 單一來源、綜合分數 2.2 未達 2.5 門檻。"
+          },
+          {
+            "eventKey": "thailand-sec-bitkub-hack-concealment",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 3,
+            "volume": 1,
+            "score": 2.2,
+            "decision": "dropped",
+            "reason": "泰國 SEC 指控 Bitkub 隱匿 2021 年遭駭屬回溯性執法，單一來源、分數未達門檻。"
+          },
+          {
+            "eventKey": "lido-move-staked-eth-validators",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Lido 調整驗證者架構偏技術性內部工程，對外影響有限，分數偏低。"
+          },
+          {
+            "eventKey": "cantor-amina-crypto-bank-ipo",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Cantor 為 crypto 銀行 AMINA 上市把脈仍屬初步洽談、尚無定案，證據不足。"
+          },
+          {
+            "eventKey": "storj-chapter-11-restructuring",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Storj 聲請重整規模有限且含代幣價格波動成分，未達 others 門檻。"
+          },
+          {
+            "eventKey": "cftc-prediction-markets-advisory",
+            "source": "Readwise/CoinDesk",
+            "class": "B",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "CFTC 對預測市場的一般性顧問告示非具體法規變動，分數偏低。"
+          },
+          {
+            "eventKey": "europe-mica-crypto-ma-wave",
+            "source": "Readwise/CoinDesk",
+            "class": "B",
+            "impact": 1,
+            "volume": 1,
+            "score": 1.0,
+            "decision": "dropped",
+            "reason": "歐洲監理門檻可能引發併購潮屬推測性分析、非具體事件。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 20,
+          "eligible": 9,
+          "ineligible": 11
+        }
+      }
     }
   ]
 }
