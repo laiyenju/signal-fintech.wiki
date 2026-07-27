@@ -322,6 +322,318 @@
           "ineligible": 15
         }
       }
+    },
+    {
+      "runAt": "2026-07-27T21:51:16Z",
+      "outcome": "no_change",
+      "notes": "兩 scope cover 均為今日鎖定；台灣過去 24 小時無以金融科技為核心的合格新聞，全球新候選不是缺乏可引用公開來源（如 Wise 遭美拒發銀行執照僅 Bloomberg 付費源、被 egress policy 擋）就是單一來源、綜合分未達 others 2.5 門檻，依寧缺勿濫不新增。無 others 過期（最舊 07-21 剛好 7 天內）。",
+      "sources": [
+        {
+          "name": "Banking Dive",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Bankless",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "CoinDesk",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Finextra",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Hacker News",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Dealbook",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Economy",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Technology",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "PYMNTS",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR AI",
+          "scope": "global",
+          "windowItems": 15,
+          "viaRss": 15,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Dev",
+          "scope": "global",
+          "windowItems": 14,
+          "viaRss": 14,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Fintech",
+          "scope": "global",
+          "windowItems": 10,
+          "viaRss": 10,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TechCrunch Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Techmeme",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Block",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Fintech Times",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Yahoo 財經",
+          "scope": "tw",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（科技）",
+          "scope": "tw",
+          "windowItems": 7,
+          "viaRss": 7,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（財經）",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "公視新聞",
+          "scope": "tw",
+          "windowItems": 25,
+          "viaRss": 25,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "科技新報",
+          "scope": "tw",
+          "windowItems": 40,
+          "viaRss": 40,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "經濟日報",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        }
+      ],
+      "tw": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：過去 24 小時台灣沒有以金融科技為核心的重點事件",
+          "eventKey": null
+        },
+        "scoredPool": [],
+        "rejectedSummary": {
+          "total": 8,
+          "eligible": 0,
+          "ineligible": 8
+        }
+      },
+      "global": {
+        "cover": {
+          "tier": "top",
+          "headline": "代幣化平台 Securitize 取得美國 SEC 投資顧問牌照，強化華爾街與鏈上投資布局",
+          "eventKey": null
+        },
+        "scoredPool": [
+          {
+            "eventKey": "wise-us-bank-charter-rejected",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 3,
+            "volume": 1,
+            "score": 2.2,
+            "decision": "dropped",
+            "reason": "美銀行監理機構否決 Wise 信託銀行執照、股價下跌，屬重要金融科技監理事件；但唯一可得來源 Bloomberg 為付費且被 egress policy 擋，無可追溯公開連結，依只用真實公開來源原則不上站。"
+          },
+          {
+            "eventKey": "uphold-layoffs-17pct",
+            "source": "Readwise Reader",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Uphold 裁員 17% 轉攻企業業務，屬公司營運調整、無監理或連鎖證據，單一來源綜合分未達 2.5。"
+          },
+          {
+            "eventKey": "cantor-amina-ipo",
+            "source": "Readwise Reader",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Cantor 為加密銀行 AMINA 探詢上市途徑，仍在洽談、未定案，單一來源分數不足。"
+          },
+          {
+            "eventKey": "thai-sec-bitkub-cyberattack",
+            "source": "Readwise Reader",
+            "class": "B",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "泰國 SEC 指控 Bitkub 隱匿 2021 年遭駭，屬個案執法、影響侷限，單一來源未達門檻。"
+          },
+          {
+            "eventKey": "storj-chapter11",
+            "source": "Readwise Reader",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "去中心化儲存 Storj 聲請 Chapter 11、代幣下跌，題材利基、單一來源分數不足。"
+          },
+          {
+            "eventKey": "visa-airwallex-freight-payments",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Visa 與 Airwallex 合作貨運支付屬產品層合作、無監理或連鎖效應，單一來源分數不足。"
+          },
+          {
+            "eventKey": "corgi-insurtech-4b",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "保險科技 Corgi 傳以 40 億美元估值募資，屬單筆融資、reportedly 未證實，分數不足。"
+          },
+          {
+            "eventKey": "cftc-prediction-markets-advisory",
+            "source": "Readwise Reader",
+            "class": "B",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "CFTC 再度警示預測市場勿走捷徑，屬產業層監理提醒、非既有 Fanatics 併購同一事件，不足以新增亦不構成該項 context。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 16,
+          "eligible": 8,
+          "ineligible": 8
+        }
+      }
     }
   ]
 }
