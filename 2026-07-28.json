@@ -1240,6 +1240,319 @@
           "ineligible": 5
         }
       }
+    },
+    {
+      "runAt": "2026-07-28T06:54:07Z",
+      "outcome": "published",
+      "notes": "台北日兩個 scope 的 cover 皆已於今日鎖定，僅處理 others。台灣新增 LINE Bank×MaiCoin（VASP 主帳戶扣款）與 LINE Pay Money 完整串接公股行庫兩則直接金融科技新聞；全球本輪重點事件多已在既有 others，其餘為純幣價或低於門檻，未新增。",
+      "sources": [
+        {
+          "name": "Banking Dive",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Bankless",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "CoinDesk",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Finextra",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Hacker News",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Dealbook",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Economy",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Technology",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "PYMNTS",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR AI",
+          "scope": "global",
+          "windowItems": 15,
+          "viaRss": 15,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Dev",
+          "scope": "global",
+          "windowItems": 14,
+          "viaRss": 14,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Fintech",
+          "scope": "global",
+          "windowItems": 10,
+          "viaRss": 10,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TechCrunch Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Techmeme",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Block",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Fintech Times",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Yahoo 財經",
+          "scope": "tw",
+          "windowItems": 30,
+          "viaRss": 30,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 1
+        },
+        {
+          "name": "中央社 CNA（科技）",
+          "scope": "tw",
+          "windowItems": 8,
+          "viaRss": 8,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（財經）",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 1
+        },
+        {
+          "name": "公視新聞",
+          "scope": "tw",
+          "windowItems": 25,
+          "viaRss": 25,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "科技新報",
+          "scope": "tw",
+          "windowItems": 40,
+          "viaRss": 40,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "經濟日報",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        }
+      ],
+      "tw": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：過去 24 小時台灣沒有以金融科技為核心的重點事件",
+          "eventKey": null
+        },
+        "scoredPool": [
+          {
+            "eventKey": "linebank-maicoin-vasp-autodebit",
+            "source": "中央社 CNA（財經）",
+            "class": "A",
+            "impact": 3,
+            "volume": 2,
+            "score": 2.6,
+            "decision": "others",
+            "reason": "純網銀切入 VASP 金流、銜接新版虛擬資產專法，直接金融科技且具體落地。"
+          },
+          {
+            "eventKey": "linepay-money-public-banks",
+            "source": "Yahoo 財經",
+            "class": "A",
+            "impact": 3,
+            "volume": 2,
+            "score": 2.6,
+            "decision": "others",
+            "reason": "電支龍頭完整串接公股行庫與中華郵政，屬支付基礎設施擴張。"
+          },
+          {
+            "eventKey": "michael-burry-ai-private-credit",
+            "source": "科技新報",
+            "class": "C",
+            "impact": 1,
+            "volume": 1,
+            "score": 1.0,
+            "decision": "dropped",
+            "reason": "投資人對 AI 私募信貸的風險評論，屬財經觀點而非金融科技事件核心。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 3,
+          "eligible": 2,
+          "ineligible": 1
+        }
+      },
+      "global": {
+        "cover": {
+          "tier": "top",
+          "headline": "代幣化平台 Securitize 取得美國 SEC 投資顧問牌照，強化華爾街與鏈上投資布局",
+          "eventKey": null
+        },
+        "scoredPool": [
+          {
+            "eventKey": "thailand-sec-bitkub-hack",
+            "source": "coindesk.com",
+            "class": "A",
+            "impact": 3,
+            "volume": 1,
+            "score": 2.2,
+            "decision": "dropped",
+            "reason": "泰國 SEC 指控 Bitkub 隱匿 2021 年駭客事件，單一來源、屬區域性舊案執法，全球金融科技外溢有限，低於收錄門檻且全球 others 已飽和。"
+          },
+          {
+            "eventKey": "uphold-layoffs-17pct",
+            "source": "coindesk.com",
+            "class": "C",
+            "impact": 1,
+            "volume": 1,
+            "score": 1.0,
+            "decision": "dropped",
+            "reason": "加密交易平台裁員屬例行企業重整，非金融科技事件核心。"
+          },
+          {
+            "eventKey": "storj-chapter11-token-slide",
+            "source": "coindesk.com",
+            "class": "C",
+            "impact": 1,
+            "volume": 1,
+            "score": 1.0,
+            "decision": "dropped",
+            "reason": "加密儲存商破產伴隨代幣下跌，偏純幣價與失敗事件、與既有 BitMart 觀察同一主題。"
+          },
+          {
+            "eventKey": "us-senate-clarity-act-delay",
+            "source": "coindesk.com",
+            "class": "B",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "美國參院暫緩加密市場結構法案僅為程序延宕、無具體改變，影響力不足。"
+          },
+          {
+            "eventKey": "cftc-prediction-market-advisory",
+            "source": "coindesk.com",
+            "class": "B",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "CFTC 對預測市場自我認證的勸告性通知，非正式決議、影響力偏低。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 5,
+          "eligible": 1,
+          "ineligible": 4
+        }
+      }
     }
   ]
 }
