@@ -634,6 +634,329 @@
           "ineligible": 8
         }
       }
+    },
+    {
+      "runAt": "2026-07-28T00:55:48Z",
+      "outcome": "published",
+      "notes": "台北時間 07-28，tw 與 global 的 cover 皆已於今日鎖定（tw 為本日觀察、global 為 Securitize 取得 SEC 投顧牌照），本輪僅新增合格 others。global 新增 Wise 遭美駁回全國信託銀行執照、Kalshi/Polymarket 暫擋明州預測市場禁令兩則 A 類；tw 過去 24 小時無達門檻的金融科技核心事件（聯徵中心槓桿資料交換仍在討論、單一來源，未達標）。多數金融科技外電（CoinDesk、Finextra、PYMNTS 等）因網路政策阻擋，改以 Reader 策展來源與 TLDR 拆出的原始連結為主。",
+      "sources": [
+        {
+          "name": "Banking Dive",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Bankless",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "CoinDesk",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 1
+        },
+        {
+          "name": "Finextra",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Hacker News",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Dealbook",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Economy",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Technology",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "PYMNTS",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR AI",
+          "scope": "global",
+          "windowItems": 15,
+          "viaRss": 15,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Dev",
+          "scope": "global",
+          "windowItems": 14,
+          "viaRss": 14,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Fintech",
+          "scope": "global",
+          "windowItems": 10,
+          "viaRss": 10,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 1
+        },
+        {
+          "name": "TechCrunch Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Techmeme",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Block",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Fintech Times",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Yahoo 財經",
+          "scope": "tw",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（科技）",
+          "scope": "tw",
+          "windowItems": 7,
+          "viaRss": 7,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（財經）",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "公視新聞",
+          "scope": "tw",
+          "windowItems": 25,
+          "viaRss": 25,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "科技新報",
+          "scope": "tw",
+          "windowItems": 40,
+          "viaRss": 40,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "經濟日報",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        }
+      ],
+      "tw": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：過去 24 小時台灣沒有以金融科技為核心的重點事件",
+          "eventKey": null
+        },
+        "scoredPool": [
+          {
+            "eventKey": "jcic-leverage-data-to-brokers",
+            "source": "經濟日報",
+            "class": "B",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "金管會研議由聯徵中心以去識別化方式提供借款戶在銀行體系的總負債資料給券商以監控跨業槓桿，屬金融監理邊界議題，但仍在會議討論階段、單一來源，證據不足且未達 others 門檻。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 12,
+          "eligible": 1,
+          "ineligible": 11
+        }
+      },
+      "global": {
+        "cover": {
+          "tier": "top",
+          "headline": "代幣化平台 Securitize 取得美國 SEC 投資顧問牌照，強化華爾街與鏈上投資布局",
+          "eventKey": null
+        },
+        "scoredPool": [
+          {
+            "eventKey": "wise-us-trust-charter-rejected",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 4,
+            "volume": 1,
+            "score": 2.8,
+            "decision": "others",
+            "reason": "美國監理機關正式駁回 Wise 全國信託銀行執照、股價下跌逾一成，屬明確的金融科技監理決議且有實質市場反應，達門檻。"
+          },
+          {
+            "eventKey": "kalshi-polymarket-minnesota-injunction",
+            "source": "CoinDesk",
+            "class": "A",
+            "impact": 4,
+            "volume": 1,
+            "score": 2.8,
+            "decision": "others",
+            "reason": "聯邦法院暫緩明州預測市場禁令、CFTC 選邊主張聯邦優先，牽動整個預測市場產業的跨州合規版圖，達門檻並延續本週預測市場主題。"
+          },
+          {
+            "eventKey": "visa-airwallex-freight-payments",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Visa 與 Airwallex 把跨境支付嵌入貨運物流平台屬 A 類，但為單一來源的合作宣布、無監理或連鎖效應證據，綜合分數未達 2.5。"
+          },
+          {
+            "eventKey": "corgi-insurtech-4b-round",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "保險科技 Corgi 傳以 40 億美元估值募資屬 A 類，但為『據報導』單一來源、僅估值消息，分數不足。"
+          },
+          {
+            "eventKey": "us-senate-crypto-clarity-act-delay",
+            "source": "CoinDesk",
+            "class": "B",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "美參院暫緩加密市場結構法案排審屬政策邊界，但為『尚未表決、延後處理』的非事件，證據與影響皆不足。"
+          },
+          {
+            "eventKey": "lido-consolidate-validators",
+            "source": "CoinDesk",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Lido 移轉 165 億美元質押 ETH 以精簡驗證者屬鏈上技術基礎設施，但議題偏技術、影響侷限，分數不足。"
+          },
+          {
+            "eventKey": "cantor-advises-amina-listing",
+            "source": "CoinDesk",
+            "class": "A",
+            "impact": 1,
+            "volume": 1,
+            "score": 1.0,
+            "decision": "dropped",
+            "reason": "Cantor 傳為加密銀行 AMINA 探索上市途徑，但明確標示『討論中、尚無最終決定』，過度臆測、分數不足。"
+          },
+          {
+            "eventKey": "bitkub-thailand-sec-allegation",
+            "source": "CoinDesk",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "泰國 SEC 指控 Bitkub 隱匿 2021 年 5,000 萬美元駭客事件，屬舊事件的監理指控、影響侷限，分數不足。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 18,
+          "eligible": 8,
+          "ineligible": 10
+        }
+      }
     }
   ]
 }
