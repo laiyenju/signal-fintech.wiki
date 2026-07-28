@@ -313,6 +313,328 @@
           "ineligible": 2
         }
       }
+    },
+    {
+      "runAt": "2026-07-28T21:51:09Z",
+      "outcome": "published",
+      "notes": "全球多數金融科技外媒（CoinDesk、PYMNTS、Finextra、The Block、NYT 等）本輪遭出口政策擋下（403），可用來源僅剩 TLDR 與 Readwise feed（多為 CoinDesk 單一來源摘要）。台灣端 cover 今日已鎖定、無新合格金融科技事件，維持原狀；全球端換日，將前一日 EthSystems 觀察 cover 轉存為本週要聞，並以 24 小時內唯一清楚成立的 A 類基礎設施新聞 Ondo 轉向私有交易網路為本日觀察，影響力不足 3 分故列 watch。因來源單一、報導量普遍偏低，其餘候選未達門檻，寧缺勿濫。",
+      "sources": [
+        {
+          "name": "Banking Dive",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Bankless",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "CoinDesk",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Finextra",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Hacker News",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Dealbook",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Economy",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Technology",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "PYMNTS",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR AI",
+          "scope": "global",
+          "windowItems": 29,
+          "viaRss": 29,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Dev",
+          "scope": "global",
+          "windowItems": 29,
+          "viaRss": 29,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Fintech",
+          "scope": "global",
+          "windowItems": 10,
+          "viaRss": 10,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TechCrunch Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Techmeme",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Block",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Fintech Times",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Yahoo 財經",
+          "scope": "tw",
+          "windowItems": 30,
+          "viaRss": 30,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（科技）",
+          "scope": "tw",
+          "windowItems": 11,
+          "viaRss": 11,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（財經）",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "公視新聞",
+          "scope": "tw",
+          "windowItems": 25,
+          "viaRss": 25,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "科技新報",
+          "scope": "tw",
+          "windowItems": 40,
+          "viaRss": 40,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "經濟日報",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        }
+      ],
+      "tw": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：過去 24 小時台灣缺乏以金融科技為核心的重點事件",
+          "eventKey": null
+        },
+        "scoredPool": [],
+        "rejectedSummary": {
+          "total": 22,
+          "eligible": 0,
+          "ineligible": 22
+        }
+      },
+      "global": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：代幣化業者 Ondo 放棄自建公有代幣化資產鏈，改推私有高速交易網路",
+          "eventKey": "ondo-private-trading-network"
+        },
+        "scoredPool": [
+          {
+            "eventKey": "ondo-private-trading-network",
+            "source": "Readwise（CoinDesk）",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "cover",
+            "reason": "24 小時內唯一清楚成立、與前一 cover 不同事件的 A 類基礎設施新聞；影響力不足 3 分列本日觀察。"
+          },
+          {
+            "eventKey": "clarity-act-institutions-back",
+            "source": "Readwise（CoinDesk）",
+            "class": "B",
+            "impact": 4,
+            "volume": 1,
+            "score": 2.8,
+            "decision": "dropped",
+            "reason": "B 類邊界議題；本輪新進總數 N<5，B 類上限為 0，且來源摘要對法案進度說法不一，證據不足，不收。"
+          },
+          {
+            "eventKey": "binance-aml-freeze-delay",
+            "source": "Readwise（CoinDesk）",
+            "class": "B",
+            "impact": 3,
+            "volume": 1,
+            "score": 2.2,
+            "decision": "dropped",
+            "reason": "分數未達 others 門檻 2.5，且 B 類上限為 0。"
+          },
+          {
+            "eventKey": "zcash-shielded-pool-ironwood",
+            "source": "Readwise（CoinDesk）",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "純協定升級、偏加密原生技術，分數未達 2.5。"
+          },
+          {
+            "eventKey": "hyperliquid-perps-defi",
+            "source": "Readwise（CoinDesk）",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "DeFi 流動性布局，題材偏窄，分數未達 2.5。"
+          },
+          {
+            "eventKey": "corgi-insurtech-4b",
+            "source": "TLDR Fintech（TechCrunch）",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "保險科技募資，單一來源、分數未達 2.5。"
+          },
+          {
+            "eventKey": "revolut-australia-license",
+            "source": "TLDR Fintech（Bloomberg）",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Revolut 近期已收錄於本週要聞，此為另一子事件但分數未達 2.5。"
+          },
+          {
+            "eventKey": "morgan-stanley-eth-sol-etp",
+            "source": "Readwise（CoinDesk）",
+            "class": "A",
+            "impact": 3,
+            "volume": 1,
+            "score": 2.2,
+            "decision": "dropped",
+            "reason": "與既有本週要聞為同一事件，前輪已收錄，去重不重複。"
+          },
+          {
+            "eventKey": "russia-digital-depository-rules",
+            "source": "Readwise（CoinDesk）",
+            "class": "B",
+            "impact": 3,
+            "volume": 1,
+            "score": 2.2,
+            "decision": "dropped",
+            "reason": "同一事件後續已於前輪加入 Sberbank 項目的脈絡，屬重複。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 20,
+          "eligible": 9,
+          "ineligible": 11
+        }
+      }
     }
   ]
 }
