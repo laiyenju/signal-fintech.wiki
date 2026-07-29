@@ -1196,6 +1196,319 @@
           "ineligible": 7
         }
       }
+    },
+    {
+      "runAt": "2026-07-29T06:53:10Z",
+      "outcome": "published",
+      "notes": "兩個 scope 的 cover 皆已於今日鎖定，維持原樣。台灣本輪無新的金融科技核心事件，既有清單原樣保留。全球僅收錄 1 則 A 類新聞：SK 海力士連動鏈上永續合約閃崩與 Trade.xyz 補償／預言機爭議；當日全球最強的 Clarity Act 立法屬 B 類，因本輪新進數 N<5、B 上限為 0 而不收錄。",
+      "sources": [
+        {
+          "name": "Banking Dive",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Bankless",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "CoinDesk",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Finextra",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Hacker News",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Dealbook",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Economy",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Technology",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "PYMNTS",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR AI",
+          "scope": "global",
+          "windowItems": 14,
+          "viaRss": 14,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Dev",
+          "scope": "global",
+          "windowItems": 15,
+          "viaRss": 15,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TechCrunch Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Techmeme",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Block",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Fintech Times",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Yahoo 財經",
+          "scope": "tw",
+          "windowItems": 30,
+          "viaRss": 30,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（科技）",
+          "scope": "tw",
+          "windowItems": 10,
+          "viaRss": 10,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（財經）",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "公視新聞",
+          "scope": "tw",
+          "windowItems": 25,
+          "viaRss": 25,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "科技新報",
+          "scope": "tw",
+          "windowItems": 40,
+          "viaRss": 40,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "經濟日報",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        }
+      ],
+      "tw": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：過去 24 小時台灣缺乏以金融科技為核心的重點事件",
+          "eventKey": null
+        },
+        "scoredPool": [
+          {
+            "eventKey": "mandela-digital-stablecoin-funding",
+            "source": "Yahoo 財經",
+            "class": "A",
+            "impact": 1,
+            "volume": 1,
+            "score": 1.0,
+            "decision": "dropped",
+            "reason": "美元穩定幣新創獲 500 萬美元小額注資，影響力與報導量皆低、非台灣核心且僅單一來源，未達 others 2.5 門檻。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 3,
+          "eligible": 1,
+          "ineligible": 2
+        }
+      },
+      "global": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：代幣化業者 Ondo 放棄自建公有代幣化資產鏈，改推私有高速交易網路",
+          "eventKey": null
+        },
+        "scoredPool": [
+          {
+            "eventKey": "skhynix-onchain-perp-flashcrash-tradexyz",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 3,
+            "volume": 2,
+            "score": 2.6,
+            "decision": "others",
+            "reason": "鏈上 RWA 永續合約閃崩、約 6,000 萬美元清算，Trade.xyz 補償並檢討預言機設計，屬數位資產基礎設施核心事件，score 達標且為本輪最強新事件。"
+          },
+          {
+            "eventKey": "clarity-act-blackrock-fidelity-senate-shelved",
+            "source": "Readwise/CoinDesk",
+            "class": "B",
+            "impact": 3,
+            "volume": 3,
+            "score": 3.0,
+            "decision": "dropped",
+            "reason": "美國加密市場結構立法獲 BlackRock、Fidelity 力挺但遭參院擱置，屬重大法規議題（B 類）；本輪新進數 N<5，B 類上限為 0，故不收錄。"
+          },
+          {
+            "eventKey": "thailand-sec-bitkub-hack-concealment",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "泰國 SEC 指控 Bitkub 隱匿 5,000 萬美元駭客事件，屬金融資安／監理，但僅單一來源、score<2.5。"
+          },
+          {
+            "eventKey": "coinbase-canada-everything-exchange",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Coinbase 加拿大新任執行長受訪談擴張策略，偏表態、非具體決議，單一來源、score<2.5。"
+          },
+          {
+            "eventKey": "cantor-advising-amina-crypto-bank-ipo",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Cantor 為加密銀行 AMINA 規劃上市，屬 fintech 資本動作，但仍在洽談階段、單一來源、score<2.5。"
+          },
+          {
+            "eventKey": "hyperliquid-perps-into-defi-money-lego",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Hyperliquid 把永續合約帶進 DeFi 組合性，與既有 perps 主題重疊、score<2.5。"
+          },
+          {
+            "eventKey": "storj-chapter11-crypto-cloud",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 1,
+            "volume": 1,
+            "score": 1.0,
+            "decision": "dropped",
+            "reason": "雲端資料公司 Storj 聲請破產保護，影響侷限、與既有加密寒冬主題重疊，score<2.5。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 9,
+          "eligible": 7,
+          "ineligible": 2
+        }
+      }
     }
   ]
 }
