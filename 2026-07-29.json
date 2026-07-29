@@ -2063,6 +2063,298 @@
           "ineligible": 2
         }
       }
+    },
+    {
+      "runAt": "2026-07-29T15:50:49Z",
+      "outcome": "no_change",
+      "notes": "本日兩 scope 的 cover 皆已於今日鎖定（tw 為狀態型本日觀察、global 為 Ondo 私有交易網路的本日觀察）。距上一輪僅約 3 小時，既有 others 已完整覆蓋本波新聞週期；本輪新候選多為單一來源（CoinDesk，其餘加密源遭代理封鎖）的加密新聞，最強者誠實評分後綜合分數約 2.2，未達 others 2.5 門檻，且無為既有事件帶來實質新事實的後續，依寧缺勿濫不新增。",
+      "sources": [
+        {
+          "name": "Banking Dive",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Bankless",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "CoinDesk",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Finextra",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Hacker News",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Dealbook",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Economy",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Technology",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "PYMNTS",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR AI",
+          "scope": "global",
+          "windowItems": 31,
+          "viaRss": 31,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Dev",
+          "scope": "global",
+          "windowItems": 27,
+          "viaRss": 27,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TechCrunch Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Techmeme",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Block",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Fintech Times",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Yahoo 財經",
+          "scope": "tw",
+          "windowItems": 30,
+          "viaRss": 30,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（科技）",
+          "scope": "tw",
+          "windowItems": 9,
+          "viaRss": 9,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（財經）",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "公視新聞",
+          "scope": "tw",
+          "windowItems": 25,
+          "viaRss": 25,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "科技新報",
+          "scope": "tw",
+          "windowItems": 40,
+          "viaRss": 40,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "經濟日報",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        }
+      ],
+      "tw": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：過去 24 小時台灣缺乏以金融科技為核心的重點事件",
+          "eventKey": null
+        },
+        "scoredPool": [],
+        "rejectedSummary": {
+          "total": 5,
+          "eligible": 0,
+          "ineligible": 5
+        }
+      },
+      "global": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：代幣化業者 Ondo 放棄自建公有代幣化資產鏈，改推私有高速交易網路",
+          "eventKey": null
+        },
+        "scoredPool": [
+          {
+            "eventKey": "binance-commodity-options-2026-07",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 3,
+            "volume": 1,
+            "score": 2.2,
+            "decision": "dropped",
+            "reason": "全球最大加密交易所推商品選擇權、日量達數十億美元屬 A 類產品線擴張，但僅 CoinDesk 單一來源、綜合分數 2.2 未達 others 2.5 門檻。"
+          },
+          {
+            "eventKey": "ionic-digital-nasdaq-debut-2026-07-29",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 3,
+            "volume": 1,
+            "score": 2.2,
+            "decision": "dropped",
+            "reason": "Ionic Digital 那斯達克掛牌估值 28 億美元、為 Celsius 求償人提供退場，具實質金額但單一來源、分數 2.2 未達門檻。"
+          },
+          {
+            "eventKey": "brale-stablecoin-scaling-protocol-2026-07-29",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Brale 新協定解決自訂穩定幣擴張的橋接碎片化屬 A 類基礎設施，但為新創單方說法、無實際採用證據，分數 1.6 偏低。"
+          },
+          {
+            "eventKey": "1inch-aqua-liquidity-13-chains-2026-07-27",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "1inch Aqua 跨 13 鏈流動性協定為 DeFi 基礎設施 A 類，但單一來源、影響力偏低，分數 1.6 未達門檻。"
+          },
+          {
+            "eventKey": "hyperliquid-money-lego-defi-2026-07-28",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Hyperliquid 開放共享流動性組合性屬 DeFi 基礎設施 A 類，惟屬既有平台的漸進功能、單一來源，分數 1.6。"
+          },
+          {
+            "eventKey": "zcash-ironwood-shielded-pool-2026-07-28",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Zcash Ironwood 升級封存 17 億美元隱私池屬區塊鏈技術 A 類，但偏加密原生技術、影響侷限，分數 1.6。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 18,
+          "eligible": 6,
+          "ineligible": 12
+        }
+      }
     }
   ]
 }
