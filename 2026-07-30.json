@@ -1371,6 +1371,298 @@
           "ineligible": 12
         }
       }
+    },
+    {
+      "runAt": "2026-07-30T09:58:00Z",
+      "outcome": "no_change",
+      "notes": "本輪台北時間今日兩個 scope 的 cover 皆已於稍早鎖定（tw 為狀態型本日觀察、global 為 Brale ION Protocol），依每日只決定一次原則不得更換。48 小時 RSS 中 CoinDesk、Finextra、PYMNTS 等英文金融科技來源全遭 egress 政策 403，以 Readwise Reader feed（含 CoinDesk）補全；比對後 07-28～07-29 具實質性的全球金融科技事件多已在前輪收錄，本輪新出現者多為比特幣行情、Fed 決議、財報與觀點分析（C 類），或屬既有項目的單薄程序性後續，無一則單一來源事件影響力達門檻。台灣端候選由台股重挫、財報、半導體與災害新聞主導，無金融科技核心新事件。故無合格新進內容、無 7 天滾動汰除（最舊 others 為 07-23、屆齡未逾期），維持原 data.json。",
+      "sources": [
+        {
+          "name": "Banking Dive",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Bankless",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "CoinDesk",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Finextra",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Hacker News",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Dealbook",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Economy",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Technology",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "PYMNTS",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR AI",
+          "scope": "global",
+          "windowItems": 17,
+          "viaRss": 17,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Dev",
+          "scope": "global",
+          "windowItems": 12,
+          "viaRss": 12,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TechCrunch Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Techmeme",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Block",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Fintech Times",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Yahoo 財經",
+          "scope": "tw",
+          "windowItems": 30,
+          "viaRss": 30,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（科技）",
+          "scope": "tw",
+          "windowItems": 11,
+          "viaRss": 11,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（財經）",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "公視新聞",
+          "scope": "tw",
+          "windowItems": 25,
+          "viaRss": 25,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "科技新報",
+          "scope": "tw",
+          "windowItems": 40,
+          "viaRss": 40,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "經濟日報",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        }
+      ],
+      "tw": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：過去 24 小時台灣缺乏以金融科技為核心的重點事件",
+          "eventKey": null
+        },
+        "scoredPool": [],
+        "rejectedSummary": {
+          "total": 4,
+          "eligible": 0,
+          "ineligible": 4
+        }
+      },
+      "global": {
+        "cover": {
+          "tier": "watch",
+          "headline": "穩定幣基礎設施商 Brale 推出 ION Protocol，以「銷毀—鑄造」跨鏈機制解決客製穩定幣流動性瓶頸",
+          "eventKey": null
+        },
+        "scoredPool": [
+          {
+            "eventKey": "binance-gold-silver-options-2026-07",
+            "source": "CoinDesk (Readwise)",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "幣安在商品期貨後推出黃金、白銀選擇權屬新產品，但僅單一來源、影響侷限於自家平台，綜合分數未達 others 2.5 門檻。"
+          },
+          {
+            "eventKey": "morgan-stanley-247-banking-2026-07",
+            "source": "CoinDesk (Readwise)",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "摩根士丹利高管稱朝九晚五銀行時代將終結，屬代幣化與 24/7 市場的觀點評論而非具體事件，影響力不足以進 others。"
+          },
+          {
+            "eventKey": "clarity-act-senate-ethics-2026-07",
+            "source": "CoinDesk (Readwise)",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "參議員研擬強化 CLARITY Act 倫理條款以爭取票數，屬既有 CLARITY Act others 項目的程序性後續，內容單薄無實質新進展，依同事件規則不另增 context。"
+          },
+          {
+            "eventKey": "1inch-aqua-liquidity-2026-07",
+            "source": "CoinDesk (Readwise)",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "1inch 推出跨 13 鏈 Aqua 流動性協定屬 DeFi 基礎設施新品，但利基、單一來源、影響有限，未達門檻。"
+          },
+          {
+            "eventKey": "zcash-ironwood-shielded-pool-2026-07",
+            "source": "CoinDesk (Readwise)",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Zcash 完成 Ironwood 遮蔽池升級屬單一協定的隱私技術升級，利基、單一來源，綜合分數不足。"
+          },
+          {
+            "eventKey": "coinbase-canada-everything-exchange-2026-07",
+            "source": "CoinDesk (Readwise)",
+            "class": "B",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Coinbase 加拿大喊話需明確規則以擴張衍生品與代幣化，屬呼籲與擴張規劃、尚無具體監理決議，單一來源，未達 others 門檻。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 20,
+          "eligible": 6,
+          "ineligible": 14
+        }
+      }
     }
   ]
 }
