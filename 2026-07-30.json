@@ -1925,6 +1925,288 @@
           "ineligible": 9
         }
       }
+    },
+    {
+      "runAt": "2026-07-30T15:53:59Z",
+      "outcome": "published",
+      "notes": "台北時間 07-30 兩個 scope 的 cover 皆已於今日稍早鎖定，故本輪不動 cover。global 新增 1 則 A 類本週要聞（PayPal 攜手 Amazon 於德奧推出 BNPL）；tw 過去 24 小時僅見傳統金融與總經新聞，無合格 fintech 核心事件，維持原清單。",
+      "sources": [
+        {
+          "name": "Banking Dive",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Bankless",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "CoinDesk",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Finextra",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Hacker News",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Dealbook",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Economy",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Technology",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "PYMNTS",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR AI",
+          "scope": "global",
+          "windowItems": 34,
+          "viaRss": 34,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Dev",
+          "scope": "global",
+          "windowItems": 24,
+          "viaRss": 24,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Fintech",
+          "scope": "global",
+          "windowItems": 14,
+          "viaRss": 14,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 1
+        },
+        {
+          "name": "TechCrunch Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Techmeme",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Block",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Fintech Times",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Yahoo 財經",
+          "scope": "tw",
+          "windowItems": 30,
+          "viaRss": 30,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（科技）",
+          "scope": "tw",
+          "windowItems": 10,
+          "viaRss": 10,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（財經）",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "公視新聞",
+          "scope": "tw",
+          "windowItems": 25,
+          "viaRss": 25,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "科技新報",
+          "scope": "tw",
+          "windowItems": 40,
+          "viaRss": 40,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "經濟日報",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        }
+      ],
+      "tw": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：過去 24 小時台灣缺乏以金融科技為核心的重點事件",
+          "eventKey": null
+        },
+        "scoredPool": [],
+        "rejectedSummary": {
+          "total": 9,
+          "eligible": 0,
+          "ineligible": 9
+        }
+      },
+      "global": {
+        "cover": {
+          "tier": "watch",
+          "headline": "穩定幣基礎設施商 Brale 推出 ION Protocol，以「銷毀—鑄造」跨鏈機制解決客製穩定幣流動性瓶頸",
+          "eventKey": null
+        },
+        "scoredPool": [
+          {
+            "eventKey": "paypal-amazon-bnpl-de-at",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 3.5,
+            "volume": 1,
+            "score": 2.5,
+            "decision": "others",
+            "reason": "PayPal 與 Amazon 於德奧推出分期付款，屬嵌入式金融/BNPL 核心事件、兩大品牌規模可觀，分數達 2.5 門檻，列為本週要聞。"
+          },
+          {
+            "eventKey": "moonpay-paybox-ai-agents",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 3,
+            "volume": 1,
+            "score": 2.2,
+            "decision": "dropped",
+            "reason": "首個為 AI 代理人打造的支付金庫具新意，但屬早期、單一來源、無實質金額或連鎖效應證據，綜合分數未達 2.5 門檻。"
+          },
+          {
+            "eventKey": "increase-acquires-community-bank",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 3,
+            "volume": 1,
+            "score": 2.2,
+            "decision": "dropped",
+            "reason": "銀行基礎設施 fintech（Stripe 首位員工創辦）收購社區銀行具結構意義，但單一來源、規模有限，分數未達門檻。"
+          },
+          {
+            "eventKey": "ramp-enters-canada",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Ramp 進入加拿大屬純地理擴張，影響力偏低，分數未達門檻。"
+          },
+          {
+            "eventKey": "clarity-act-senate-stall",
+            "source": "CoinDesk (Reader feed)",
+            "class": "B",
+            "impact": 4,
+            "volume": 2,
+            "score": 3.2,
+            "decision": "dropped",
+            "reason": "CLARITY Act 參院卡關、JPMorgan 示警為既有本週要聞（07-28）的同事件後續，屬 B 類；本輪新進 N 小、B 類上限為 0，且既有項目已載明法案卡關，故不新增 context。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 25,
+          "eligible": 5,
+          "ineligible": 20
+        }
+      }
     }
   ]
 }
