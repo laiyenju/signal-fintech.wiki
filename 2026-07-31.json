@@ -1,0 +1,298 @@
+{
+  "date": "2026-07-31",
+  "runs": [
+    {
+      "runAt": "2026-07-30T18:51:53Z",
+      "outcome": "published",
+      "notes": "台灣端過去 24 小時由台股去槓桿與總經波動主導，無金融科技核心事件，維持狀態型本日觀察並保留既有清單；全球端以 BIS『Project Agorá』28 家大型銀行代幣化跨境結算實測為新本日最重點，前一則 Brale 封面移入本週要聞，並移除逾 7 天項目。",
+      "sources": [
+        {
+          "name": "Banking Dive",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Bankless",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "CoinDesk",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Finextra",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Hacker News",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Dealbook",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Economy",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Technology",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "PYMNTS",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR AI",
+          "scope": "global",
+          "windowItems": 34,
+          "viaRss": 34,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Dev",
+          "scope": "global",
+          "windowItems": 24,
+          "viaRss": 24,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Fintech",
+          "scope": "global",
+          "windowItems": 14,
+          "viaRss": 14,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TechCrunch Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Techmeme",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Block",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Fintech Times",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Yahoo 財經",
+          "scope": "tw",
+          "windowItems": 29,
+          "viaRss": 29,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（科技）",
+          "scope": "tw",
+          "windowItems": 10,
+          "viaRss": 10,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（財經）",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "公視新聞",
+          "scope": "tw",
+          "windowItems": 25,
+          "viaRss": 25,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "科技新報",
+          "scope": "tw",
+          "windowItems": 40,
+          "viaRss": 40,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "經濟日報",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        }
+      ],
+      "tw": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：過去 24 小時台灣缺乏以金融科技為核心的重點事件",
+          "eventKey": null
+        },
+        "scoredPool": [
+          {
+            "eventKey": "fsc-leasing-phase3",
+            "source": "中央社 CNA（財經）",
+            "class": "B",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "金管會納管融資租賃屬傳統金融監理，未直接改變金融科技產品或基礎設施，且分數與 80/20 皆不足。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 9,
+          "eligible": 1,
+          "ineligible": 8
+        }
+      },
+      "global": {
+        "cover": {
+          "tier": "top",
+          "headline": "BIS「Project Agorá」集結 28 家大型銀行完成代幣化貨幣跨境實測，約 80 秒結清六幣別付款",
+          "eventKey": "bis-agora-tokenized-crossborder"
+        },
+        "scoredPool": [
+          {
+            "eventKey": "bis-agora-tokenized-crossborder",
+            "source": "Readwise Reader (coindesk.com)",
+            "class": "A",
+            "impact": 4,
+            "volume": 2,
+            "score": 3.2,
+            "decision": "cover",
+            "reason": "BIS 主導、28 家大型銀行以六幣別完成代幣化貨幣真實跨境結算，影響力足、屬全球金融基礎設施核心事件，設為本日最重點。"
+          },
+          {
+            "eventKey": "clarity-act-senate-delay",
+            "source": "Readwise Reader (coindesk.com)",
+            "class": "B",
+            "impact": 2,
+            "volume": 2,
+            "score": 2.0,
+            "decision": "dropped",
+            "reason": "參院延後表決屬既有 CLARITY Act 項目的後續，但為 B 類且本輪新進內容 N<5、B 類上限為 0，無法收錄。"
+          },
+          {
+            "eventKey": "ondo-weighs-acquisition",
+            "source": "Readwise Reader (coindesk.com)",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Ondo 傳評估收購仍屬未定案傳聞，與既有 Ondo 項目非同一事件，分數低於 2.5，不新增。"
+          },
+          {
+            "eventKey": "moonpay-paybox-ai-agents",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "MoonPay 為 AI 代理付款推出 PayBox，題材相關但單一來源、影響力有限，分數低於 2.5 門檻。"
+          },
+          {
+            "eventKey": "ramp-enters-canada",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 1,
+            "volume": 1,
+            "score": 1.0,
+            "decision": "dropped",
+            "reason": "Ramp 進軍加拿大屬例行市場拓展，分數低於門檻。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 5,
+          "eligible": 5,
+          "ineligible": 0
+        }
+      }
+    }
+  ]
+}
