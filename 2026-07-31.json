@@ -1431,6 +1431,308 @@
           "ineligible": 6
         }
       }
+    },
+    {
+      "runAt": "2026-07-31T09:53:07Z",
+      "outcome": "published",
+      "notes": "雙 scope 今日 cover 皆已鎖定，僅就本輪新候選新增內容。台灣端過去 24 小時以股市、總經與傳統金融個案為主，無金融科技核心新事件，維持原狀。全球端新增一則以金融資安為核心的 A 類要聞（Coldcard 硬體錢包漏洞遭盜領），其餘多為幣價、財報或既有事件的重複報導，從略。",
+      "sources": [
+        {
+          "name": "Banking Dive",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Bankless",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "CoinDesk",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Finextra",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Hacker News",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Dealbook",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Economy",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Technology",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "PYMNTS",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR AI",
+          "scope": "global",
+          "windowItems": 17,
+          "viaRss": 17,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Dev",
+          "scope": "global",
+          "windowItems": 12,
+          "viaRss": 12,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Fintech",
+          "scope": "global",
+          "windowItems": 14,
+          "viaRss": 14,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TechCrunch Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Techmeme",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Block",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Fintech Times",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Yahoo 財經",
+          "scope": "tw",
+          "windowItems": 30,
+          "viaRss": 30,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（科技）",
+          "scope": "tw",
+          "windowItems": 6,
+          "viaRss": 6,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（財經）",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "公視新聞",
+          "scope": "tw",
+          "windowItems": 25,
+          "viaRss": 25,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "科技新報",
+          "scope": "tw",
+          "windowItems": 40,
+          "viaRss": 40,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "經濟日報",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        }
+      ],
+      "tw": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：過去 24 小時台灣缺乏以金融科技為核心的重點事件",
+          "eventKey": null
+        },
+        "scoredPool": [],
+        "rejectedSummary": {
+          "total": 7,
+          "eligible": 0,
+          "ineligible": 7
+        }
+      },
+      "global": {
+        "cover": {
+          "tier": "top",
+          "headline": "BIS「Project Agorá」集結 28 家大型銀行完成代幣化貨幣跨境實測，約 80 秒結清六幣別付款",
+          "eventKey": null
+        },
+        "scoredPool": [
+          {
+            "eventKey": "coldcard-firmware-flaw-594btc",
+            "source": "Readwise Reader feed (coindesk.com)",
+            "class": "A",
+            "impact": 3.5,
+            "volume": 1,
+            "score": 2.5,
+            "decision": "others",
+            "reason": "Coldcard 硬體錢包韌體漏洞致 594 枚 BTC（約 3,800 萬美元）被盜，屬數位資產自保管基礎設施的金融資安事件，證據具體且為全新，達門檻收為本週要聞。"
+          },
+          {
+            "eventKey": "moonpay-paybox-ai-agent",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 3,
+            "volume": 1,
+            "score": 2.2,
+            "decision": "dropped",
+            "reason": "MoonPay 推出面向 AI 代理人的付款保險庫 PayBox 屬新穎題材，但僅單一來源、內文無法取得，屬早期產品發布、無採用佐證，綜合分數未達 2.5。"
+          },
+          {
+            "eventKey": "occ-rejects-wise-trust-charter",
+            "source": "beehiiv 策展電子報",
+            "class": "B",
+            "impact": 3,
+            "volume": 1,
+            "score": 2.2,
+            "decision": "dropped",
+            "reason": "OCC 否決 Wise 信託牌照路徑為監理決議，具新聞性，但僅見策展電子報一句標題、無可追溯的公開原始連結，無法上站。"
+          },
+          {
+            "eventKey": "ramp-enters-canada",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Ramp 進入加拿大屬地理擴張、規模有限，單一來源，分數偏低。"
+          },
+          {
+            "eventKey": "increase-acquires-community-bank",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Increase 收購社區銀行取得銀行執照屬基礎設施布局，但單一來源、細節不足，分數未達門檻。"
+          },
+          {
+            "eventKey": "ondo-weighs-500m-acquisition",
+            "source": "Readwise Reader feed (coindesk.com)",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Ondo 評估至多 5 億美元收購仍屬「研議中」的推測性消息，尚無定案，從略。"
+          },
+          {
+            "eventKey": "us-clarity-act-stalls",
+            "source": "Readwise Reader feed (coindesk.com)",
+            "class": "A",
+            "impact": 3,
+            "volume": 2,
+            "score": 2.6,
+            "decision": "dropped",
+            "reason": "參議院擱置 CLARITY Act 的後續，既有的同事件本週要聞已載明其排程受阻、休會在即，本輪多為重複報導與分析評論，無實質新資訊，略過不另加 context。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 15,
+          "eligible": 7,
+          "ineligible": 8
+        }
+      }
     }
   ]
 }
