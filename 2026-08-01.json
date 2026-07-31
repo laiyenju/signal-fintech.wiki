@@ -1,0 +1,317 @@
+{
+  "date": "2026-08-01",
+  "runs": [
+    {
+      "runAt": "2026-07-31T19:01:30Z",
+      "outcome": "published",
+      "notes": "台北換日（08-01）：全球前一則封面 BIS Project Agorá 依規轉入本週要聞，並移除超過 7 天的 07-24 舊項目。最近 24 小時無達門檻的全新金融科技封面事件（Coldcard、Circle 等已於前輪收錄），兩地封面皆誠實改為本日觀察，本輪無新進內容（N=0）。",
+      "sources": [
+        {
+          "name": "Banking Dive",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Bankless",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "CoinDesk",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Finextra",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Hacker News",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Dealbook",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Economy",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Technology",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "PYMNTS",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR AI",
+          "scope": "global",
+          "windowItems": 36,
+          "viaRss": 36,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Dev",
+          "scope": "global",
+          "windowItems": 26,
+          "viaRss": 26,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Fintech",
+          "scope": "global",
+          "windowItems": 14,
+          "viaRss": 14,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TechCrunch Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Techmeme",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Block",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Fintech Times",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Yahoo 財經",
+          "scope": "tw",
+          "windowItems": 30,
+          "viaRss": 30,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（科技）",
+          "scope": "tw",
+          "windowItems": 9,
+          "viaRss": 9,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（財經）",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "公視新聞",
+          "scope": "tw",
+          "windowItems": 25,
+          "viaRss": 25,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "科技新報",
+          "scope": "tw",
+          "windowItems": 40,
+          "viaRss": 40,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "經濟日報",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        }
+      ],
+      "tw": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：過去 24 小時台灣缺乏以金融科技為核心的重點事件",
+          "eventKey": null
+        },
+        "scoredPool": [],
+        "rejectedSummary": {
+          "total": 6,
+          "eligible": 0,
+          "ineligible": 6
+        }
+      },
+      "global": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：過去 24 小時全球缺乏重量級金融科技新進展",
+          "eventKey": null
+        },
+        "scoredPool": [
+          {
+            "eventKey": "moonpay-paybox-ai-agents",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "AI 代理支付基礎設施屬 A 類，但單一來源、無市場或監理連鎖佐證，分數低於 others 門檻且落在 24 小時封面窗外。"
+          },
+          {
+            "eventKey": "ramp-enters-canada",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 1,
+            "volume": 1,
+            "score": 1.0,
+            "decision": "dropped",
+            "reason": "純地理擴張、單一來源，影響力與報導量皆低，未達 others 門檻。"
+          },
+          {
+            "eventKey": "stripe-vet-buys-bank",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "金融科技併購取得銀行牌照屬 A 類，但單一來源、規模不明，未達 others 門檻。"
+          },
+          {
+            "eventKey": "us-sanctions-iran-crypto-hormuz",
+            "source": "Readwise/CoinDesk",
+            "class": "B",
+            "impact": 3,
+            "volume": 2,
+            "score": 2.6,
+            "decision": "dropped",
+            "reason": "美國對伊朗相關加密網路制裁屬邊界（B 類），本輪無合格 A 類同列，單獨收錄會違反比例限制，故不納入。"
+          },
+          {
+            "eventKey": "tether-q2-operating-profit",
+            "source": "Readwise/CoinDesk",
+            "class": "C",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "發行商季度獲利與準備金統計屬一般財報範疇（C 類），淘汰。"
+          },
+          {
+            "eventKey": "coinbase-strategy-q2-earnings",
+            "source": "Readwise/CoinDesk",
+            "class": "C",
+            "impact": 2,
+            "volume": 2,
+            "score": 2.0,
+            "decision": "dropped",
+            "reason": "交易所與持幣公司季度財報屬 C 類，淘汰。"
+          },
+          {
+            "eventKey": "ny-sues-kalshi-prediction",
+            "source": "Readwise/CoinDesk",
+            "class": "C",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "預測市場是否構成博弈之訴訟，核心非金融科技產品或基礎設施，歸 C 類淘汰。"
+          },
+          {
+            "eventKey": "visa-cuts-7pct-workforce",
+            "source": "TLDR Fintech",
+            "class": "C",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "裁員效率化屬公司經營新聞，移除科技角度後事件仍成立，歸 C 類淘汰。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 12,
+          "eligible": 4,
+          "ineligible": 8
+        }
+      }
+    }
+  ]
+}
