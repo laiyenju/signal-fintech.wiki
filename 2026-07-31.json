@@ -585,6 +585,288 @@
           "ineligible": 16
         }
       }
+    },
+    {
+      "runAt": "2026-07-31T00:51:33Z",
+      "outcome": "no_change",
+      "notes": "台北 7/31 上午執行。tw、global 兩個 cover 皆已於今日鎖定（date=2026-07-31），本輪不得更換。others 7 天窗口最舊為 2026-07-24（剛好 7 天）全數保留、無移除。本輪新事件多為股市／幣價／財報／裁員等 C 類，少數 A 類（MoonPay PayBox、Increase 收購社區銀行、Ramp 進加拿大、Ondo 評估併購）皆單一來源、影響侷限或屬投機，綜合分數未達 others 2.5 門檻；OCC/Wise/Erebor 銀行牌照題材僅見策展電子報評論、無可追溯 primary 連結故不採用。CLARITY Act 進度與既有 others 已載內容重複、X Money 為同一發表無重大新進展，皆不另增 context。結論：無合格新進內容，維持原 data.json。",
+      "sources": [
+        {
+          "name": "Banking Dive",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Bankless",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "CoinDesk",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Finextra",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Hacker News",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Dealbook",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Economy",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Technology",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "PYMNTS",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR AI",
+          "scope": "global",
+          "windowItems": 17,
+          "viaRss": 17,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Dev",
+          "scope": "global",
+          "windowItems": 12,
+          "viaRss": 12,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Fintech",
+          "scope": "global",
+          "windowItems": 14,
+          "viaRss": 14,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TechCrunch Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Techmeme",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Block",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Fintech Times",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Yahoo 財經",
+          "scope": "tw",
+          "windowItems": 30,
+          "viaRss": 30,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（科技）",
+          "scope": "tw",
+          "windowItems": 10,
+          "viaRss": 10,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（財經）",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "公視新聞",
+          "scope": "tw",
+          "windowItems": 25,
+          "viaRss": 25,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "科技新報",
+          "scope": "tw",
+          "windowItems": 40,
+          "viaRss": 40,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "經濟日報",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        }
+      ],
+      "tw": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：過去 24 小時台灣缺乏以金融科技為核心的重點事件",
+          "eventKey": null
+        },
+        "scoredPool": [],
+        "rejectedSummary": {
+          "total": 9,
+          "eligible": 0,
+          "ineligible": 9
+        }
+      },
+      "global": {
+        "cover": {
+          "tier": "top",
+          "headline": "BIS「Project Agorá」集結 28 家大型銀行完成代幣化貨幣跨境實測，約 80 秒結清六幣別付款",
+          "eventKey": null
+        },
+        "scoredPool": [
+          {
+            "eventKey": "moonpay-paybox-ai-agent",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 2.0,
+            "volume": 1.0,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "AI 代理支付金庫屬 A 類，但僅 Finextra 單一新聞稿、產品剛發表無實際採用或規模，綜合 1.6 未達 others 2.5。"
+          },
+          {
+            "eventKey": "increase-acquires-community-bank",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 2.0,
+            "volume": 1.0,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "BaaS 新創 Increase 收購自有社區銀行屬 A 類，惟單一公司、小型銀行、單一來源，影響侷限，綜合 1.6 未達門檻。"
+          },
+          {
+            "eventKey": "ramp-enters-canada",
+            "source": "TLDR Fintech",
+            "class": "A",
+            "impact": 1.5,
+            "volume": 1.0,
+            "score": 1.3,
+            "decision": "dropped",
+            "reason": "支出管理平台 Ramp 進入加拿大屬地理擴張，單一來源、影響低，綜合 1.3 未達門檻。"
+          },
+          {
+            "eventKey": "ondo-weighs-acquisition-500m",
+            "source": "Readwise/CoinDesk",
+            "class": "A",
+            "impact": 2.0,
+            "volume": 1.0,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "Ondo 評估 2.5–5 億美元併購屬 A 類代幣化整併，但僅『評估中』投機性、單一來源，且與既有 Ondo 私有鏈項目非同一事件，綜合 1.6 未達門檻。"
+          },
+          {
+            "eventKey": "occ-wise-erebor-bank-charters",
+            "source": "Readwise/Fintech Brainfood",
+            "class": "B",
+            "impact": 2.5,
+            "volume": 1.0,
+            "score": 2.2,
+            "decision": "dropped",
+            "reason": "OCC 對 Erebor 發照、駁回 Wise 信託牌照路線屬 B 類金融邊界議題，但僅見策展電子報評論（Tokenized 僅 beehiiv 追蹤連結、無可追溯 primary 連結），依規則不採用，綜合 2.2 亦未達門檻。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 22,
+          "eligible": 5,
+          "ineligible": 17
+        }
+      }
     }
   ]
 }
