@@ -595,6 +595,268 @@
           "ineligible": 4
         }
       }
+    },
+    {
+      "runAt": "2026-08-01T00:50:49Z",
+      "outcome": "no_change",
+      "notes": "本輪台北時間 08-01。tw 與 global 兩 scope 的 cover 皆已於前一輪（07-31 19:01 UTC / 08-01 03:01 台北）以 tier=watch 決定並鎖定，本輪不得替換。多數全球金融科技來源（CoinDesk、Finextra、PYMNTS、The Block、Bankless、NYT、Hacker News 等）本輪遭 egress 政策 403 封鎖，僅 TW RSS 與 Readwise Reader（含 CoinDesk 公開連結）可用。新候選以純幣價／財報等 C 類、與已收錄事件之後續為主，無達門檻之新 A 類；NY 控告 Kalshi 屬邊界議題但僅單一來源可查證、綜合分低於 2.5 且與既有明尼蘇達 Kalshi 訴訟同屬州級對決主題。7 日窗最舊項目為 07-25 未過期。依寧缺勿濫維持原 data.json，outcome=no_change。",
+      "sources": [
+        {
+          "name": "Banking Dive",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Bankless",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "CoinDesk",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Finextra",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Hacker News",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Dealbook",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Economy",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "NYT Technology",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "PYMNTS",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR AI",
+          "scope": "global",
+          "windowItems": 19,
+          "viaRss": 19,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Dev",
+          "scope": "global",
+          "windowItems": 14,
+          "viaRss": 14,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "TLDR Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "TechCrunch Fintech",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Techmeme",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Block",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "The Fintech Times",
+          "scope": "global",
+          "windowItems": 0,
+          "viaRss": 0,
+          "viaReadwise": 0,
+          "status": "silent",
+          "contributed": 0
+        },
+        {
+          "name": "Yahoo 財經",
+          "scope": "tw",
+          "windowItems": 30,
+          "viaRss": 30,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（科技）",
+          "scope": "tw",
+          "windowItems": 6,
+          "viaRss": 6,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "中央社 CNA（財經）",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "公視新聞",
+          "scope": "tw",
+          "windowItems": 25,
+          "viaRss": 25,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "科技新報",
+          "scope": "tw",
+          "windowItems": 40,
+          "viaRss": 40,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        },
+        {
+          "name": "經濟日報",
+          "scope": "tw",
+          "windowItems": 20,
+          "viaRss": 20,
+          "viaReadwise": 0,
+          "status": "active_rss",
+          "contributed": 0
+        }
+      ],
+      "tw": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：過去 24 小時台灣缺乏以金融科技為核心的重點事件",
+          "eventKey": null
+        },
+        "scoredPool": [],
+        "rejectedSummary": {
+          "total": 3,
+          "eligible": 0,
+          "ineligible": 3
+        }
+      },
+      "global": {
+        "cover": {
+          "tier": "watch",
+          "headline": "本日觀察：過去 24 小時全球缺乏重量級金融科技新進展",
+          "eventKey": null
+        },
+        "scoredPool": [
+          {
+            "eventKey": "ny-sues-kalshi",
+            "source": "Readwise Reader（CoinDesk）",
+            "class": "B",
+            "impact": 3,
+            "volume": 1,
+            "score": 2.2,
+            "decision": "dropped",
+            "reason": "紐約州控告 Kalshi 為未授權賭博平台，屬預測市場州級監理對決；惟本輪僅 CoinDesk 單一來源可查證（其餘來源遭封鎖），綜合分 2.2 低於 others 門檻 2.5，且與既有 07-27『明尼蘇達 Kalshi 訴訟』同屬同公司同主題，故不新增。"
+          },
+          {
+            "eventKey": "coldcard-exploit-followup",
+            "source": "Readwise Reader（CoinDesk）",
+            "class": "A",
+            "impact": 3,
+            "volume": 1,
+            "score": 2.2,
+            "decision": "dropped",
+            "reason": "既有 global others『Coldcard 韌體漏洞遭盜 594 BTC』之同事件後續，內容為對自保管信心與資金轉向 ETF 的分析評論，金額仍約 594 BTC／3,800 萬美元、無實質新事實，依規（後續須含實質新資訊）不新增 context。"
+          },
+          {
+            "eventKey": "us-sanctions-iran-btc-hormuz",
+            "source": "Readwise Reader（CoinDesk）",
+            "class": "B",
+            "impact": 2,
+            "volume": 1,
+            "score": 1.6,
+            "decision": "dropped",
+            "reason": "美財政部制裁一涉伊朗、以比特幣運作的荷姆茲海峽船運保險平台，屬個案性 OFAC 制裁；單一來源、對金融科技產品或基礎設施的結構性影響有限，綜合分低於門檻，不收。"
+          }
+        ],
+        "rejectedSummary": {
+          "total": 17,
+          "eligible": 3,
+          "ineligible": 14
+        }
+      }
     }
   ]
 }
